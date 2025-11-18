@@ -1,0 +1,267 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #1a1a1a;
+}
+
+.dashboard {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #ffffff;
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 1.5rem 2rem; /* reduced top padding */
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.logo-container {
+  margin-bottom: 2rem; /* reduced slightly to pull everything up */
+}
+
+.logo-container h1 {
+  font-size: 1.4rem;
+  color: #0077cc;
+  font-weight: 700;
+}
+
+.middle-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.middle-item,
+.bottom-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+  color: #1a1a1a;
+}
+
+.middle-item:hover,
+.bottom-item:hover {
+  background-color: #f0f7ff;
+}
+
+.middle-item i,
+.bottom-item i {
+  color: #0077cc;
+  font-size: 1.2rem;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* MAIN CONTENT */
+.main-content-dashboard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* HEADER */
+.header-container {
+  background: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.left-header-container form {
+  background-color: #f0f3f7;
+  padding: 0.6rem 1rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.left-header-container i {
+  margin-right: 0.5rem;
+  color: #777;
+}
+
+.left-header-container input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 1rem;
+}
+
+.right-header-container {
+  display: flex;
+  align-items: center;
+}
+
+.link-group-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.link-group-container i {
+  color: #0077cc;
+  font-size: 1.2rem;
+}
+
+.avatar-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.avatar-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* BODY CONTENT */
+.body-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.body-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.body-content p {
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+/* SECTIONS */
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #0077cc;
+}
+
+/* === FLEX APPOINTMENT LIST (instead of table) === */
+.appointment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.appointment-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 1rem 1.5rem;
+  border-radius: 0.6rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.appointment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.appointment-info h4 {
+  font-size: 1rem;
+  color: #1a1a1a;
+}
+
+.appointment-info p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.status {
+  padding: 0.4rem 1rem;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status.upcoming {
+  background-color: #e0f2ff;
+  color: #0077cc;
+}
+
+.status.completed {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+/* PRESCRIPTIONS */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1.2rem;
+  border-radius: 0.8rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card h4 {
+  color: #0077cc;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin: 0.2rem 0;
+  color: #555;
+}
+
+/* HISTORY */
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.history-item {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 0.6rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.history-item p {
+  font-size: 0.95rem;
+  color: #333;
+}
